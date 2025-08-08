@@ -1,0 +1,8 @@
+module-info.class
+com\mycompany\crudjavafx\App.class
+modelo\Estudiante.class
+clases\Conexion.class
+com\mycompany\crudjavafx\PrimaryController.class
+controlador\FXPrincipalController.class
+clases\Usuarios.class
+com\mycompany\crudjavafx\SecondaryController.class
